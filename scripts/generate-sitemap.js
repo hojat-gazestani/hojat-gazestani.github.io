@@ -1,6 +1,6 @@
 const fs = require("fs");
 const path = require("path");
-const { collectPosts, dateKey } = require("../src/lib/content.js");
+const { collectPosts, dateKey, localIsoDate } = require("../src/lib/content.js");
 
 const BASE_URL = "https://hojat-gazestani.github.io";
 const sitemapPath = path.join(process.cwd(), "public/sitemap.xml");
@@ -9,8 +9,7 @@ const posts = collectPosts();
 
 // Deterministic, content-derived lastmod (no build-time timestamps).
 const newestTime = posts.map((p) => dateKey(p.date)).reduce((m, t) => Math.max(m, t), 0);
-const isoDate = (time) =>
-  time ? new Date(time).toISOString().split("T")[0] : new Date().toISOString().split("T")[0];
+const isoDate = (time) => localIsoDate(time);
 const isoForPost = (date) => isoDate(dateKey(date) || newestTime);
 
 const categories = [...new Set(posts.map((p) => p.category))].sort();

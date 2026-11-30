@@ -1,6 +1,6 @@
 const fs = require("fs");
 const path = require("path");
-const { collectPosts, dateKey } = require("../src/lib/content.js");
+const { collectPosts, dateKey, localIsoDate } = require("../src/lib/content.js");
 
 const BASE_URL = "https://hojat-gazestani.github.io";
 const outPath = path.join(process.cwd(), "public/llms.txt");
@@ -12,7 +12,9 @@ const posts = collectPosts()
 const line = (p) =>
   `- [${p.title}](${BASE_URL}/blogs/${p.slug}/)` + (p.summary ? ` — ${p.summary}` : "");
 
-const postLines = posts.map(line).join("\n");
+const postLines = posts.map((p) =>
+  `- [${p.title}](${BASE_URL}/blogs/${p.slug}/)` + ` (${localIsoDate(dateKey(p.date))})` + (p.summary ? ` — ${p.summary}` : "")
+);
 
 const content = `# Hojat Gazestani
 

@@ -52,6 +52,19 @@ function dateKey(date) {
   return Number.isNaN(t) ? 0 : t;
 }
 
+// The source dates are ISO 8601 strings in the author's local timezone
+// (America/Los_Angeles). Parsing via `new Date(string)` treats the string as a
+// *local* time already, so to keep the same wall-clock local time when we
+// format back to an ISO date we must re-localize the TS numeric epoch: shift
+// forward by the local offset, truncate to a day, then shift back by the same
+// offset. This keeps the generated XML `<lastmod>` values and the blog frontmatter
+// dates on the same local calendar (displayed also in `llms.txt`).
+function localIsoDate(ts) {
+  if (!ts) return new Date().toISOString().split("T")[0];
+  const localMs = ts + (new Date(ts).getTimezoneOffset() * 60000);
+  return new Date(localMs).toISOString().split("T")[0];
+}
+
 // Derive a normalized post record. Uses frontmatter when present, otherwise
 // synthesizes it (title from the first H1, category from the source, etc.).
 function deriveMeta(slug, filePath, fallbackCategory) {
@@ -92,4 +105,4 @@ function collectPosts() {
   return posts;
 }
 
-module.exports = { collectPosts, rewriteImageUrls, dateKey };
+module.exports = { collectPosts, rewriteImageUrls, dateKey, localIsoDate };
