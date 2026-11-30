@@ -7,415 +7,415 @@
 
 <url>
   <loc>https://hojat-gazestani.github.io/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>monthly</changefreq>
   <priority>1.00</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>weekly</changefreq>
   <priority>0.90</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/category/Linux-Core/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>weekly</changefreq>
   <priority>0.70</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/category/ceph/</loc>
-  <lastmod>2024-10-15</lastmod>
+  <lastmod>2024-10-14</lastmod>
   <changefreq>weekly</changefreq>
   <priority>0.70</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/category/cloud-computing/</loc>
-  <lastmod>2025-08-25</lastmod>
+  <lastmod>2025-08-24</lastmod>
   <changefreq>weekly</changefreq>
   <priority>0.70</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/category/haproxy/</loc>
-  <lastmod>2026-11-29</lastmod>
+  <lastmod>2026-11-30</lastmod>
   <changefreq>weekly</changefreq>
   <priority>0.70</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/category/kubernetes/</loc>
-  <lastmod>2025-08-24</lastmod>
+  <lastmod>2025-08-23</lastmod>
   <changefreq>weekly</changefreq>
   <priority>0.70</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/category/machine-learning/</loc>
-  <lastmod>2026-11-29</lastmod>
+  <lastmod>2026-11-30</lastmod>
   <changefreq>weekly</changefreq>
   <priority>0.70</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/Linux-SetUID-SetGID-Stickybit/</loc>
-  <lastmod>2025-09-03</lastmod>
-  <changefreq>yearly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://hojat-gazestani.github.io/blogs/Linux-Standard-UNIX-Access-Control/</loc>
   <lastmod>2025-09-02</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://hojat-gazestani.github.io/blogs/Linux-Virtual-File-System/</loc>
+  <loc>https://hojat-gazestani.github.io/blogs/Linux-Standard-UNIX-Access-Control/</loc>
   <lastmod>2025-09-01</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://hojat-gazestani.github.io/blogs/Linux-boot-process/</loc>
-  <lastmod>2024-08-30</lastmod>
-  <changefreq>yearly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://hojat-gazestani.github.io/blogs/Linux-sudoers-file-guide/</loc>
-  <lastmod>2025-09-06</lastmod>
-  <changefreq>yearly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://hojat-gazestani.github.io/blogs/Linux-systemd-service-manager/</loc>
+  <loc>https://hojat-gazestani.github.io/blogs/Linux-Virtual-File-System/</loc>
   <lastmod>2025-08-31</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
+  <loc>https://hojat-gazestani.github.io/blogs/Linux-boot-process/</loc>
+  <lastmod>2024-08-29</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://hojat-gazestani.github.io/blogs/Linux-sudoers-file-guide/</loc>
+  <lastmod>2025-09-05</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://hojat-gazestani.github.io/blogs/Linux-systemd-service-manager/</loc>
+  <lastmod>2025-08-30</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
   <loc>https://hojat-gazestani.github.io/blogs/S3-Bandwidth-Benchmarking-with-Boto3/</loc>
-  <lastmod>2025-08-25</lastmod>
-  <changefreq>yearly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://hojat-gazestani.github.io/blogs/cephfs-nginx/</loc>
-  <lastmod>2024-10-15</lastmod>
-  <changefreq>yearly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://hojat-gazestani.github.io/blogs/configure-containerd-registries/</loc>
   <lastmod>2025-08-24</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
+  <loc>https://hojat-gazestani.github.io/blogs/cephfs-nginx/</loc>
+  <lastmod>2024-10-14</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://hojat-gazestani.github.io/blogs/configure-containerd-registries/</loc>
+  <lastmod>2025-08-23</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.80</priority>
+</url>
+<url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/00-preface/01-introduction/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/01-machine-learning-fundamentals/01-what-is-ml/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/01-machine-learning-fundamentals/02-ml-categories/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/01-machine-learning-fundamentals/03-ml-toolbox/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/01-machine-learning-fundamentals/04-data-scrubbing/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/01-machine-learning-fundamentals/05-setting-up-your-data/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/02-classical-machine-learning/01-regression-analysis/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/02-classical-machine-learning/02-logistic-regression/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/02-classical-machine-learning/03-support-vector-machines/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/02-classical-machine-learning/04-k-nearest-neighbors/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/02-classical-machine-learning/05-clustering-introduction/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/02-classical-machine-learning/06-k-means-clustering/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/02-classical-machine-learning/07-setting-k/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/03-neural-networks/01-neural-networks/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/04-computer-visin/01-cnn-theory/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/05-natural-language-processing/01-transformers-and-llms/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/05-natural-language-processing/02-0-rag-langchian/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/05-natural-language-processing/02-1-langchian-Expression-Language-LCEL/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/05-natural-language-processing/03-rag-langgraph/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/machine-learning/05-natural-language-processing/04-multi-query-retrieval/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/01-Conepts/01-Protocols/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/01-Conepts/02-Tune-Timeouts/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/01-Conepts/03-Proxy/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/01-Conepts/04-Load-balancer/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/02-lab-preparation/01-HAProxy-installation/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/02-lab-preparation/02-Docker-installation/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/02-lab-preparation/03-Python-installation/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/02-lab-preparation/04-my-app/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/02-lab-preparation/05-auth-app/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/02-lab-preparation/06-img-app/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/02-lab-preparation/07-Postgres/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/02-lab-preparation/ha-proxy/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/03-HAProxy/01-Backend-Frondend/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/03-HAProxy/02-timeout/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/03-HAProxy/03-listen/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/03-HAProxy/04-loadbalance/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/03-HAProxy/05-Layer-4-load-balancer/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/03-HAProxy/06-Layer-7-load-balancer/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/03-HAProxy/07-health-check/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/03-HAProxy/08-Slowstart/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/03-HAProxy/09-ACL/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/03-HAProxy/20-ActiveActive-cluster/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/04-Certificate/01-sslTermination/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/04-Certificate/02-sshPashthrough/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/04-Certificate/03-rencrypt/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/04-Certificate/04-redirect-HTTP-HTTPS/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/05-Logging/01-logging/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/05-Logging/02-rsyslo/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/06-cache/01-cache/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/07-keepalive/01-Keepalive/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/07-keepalive/02-peers/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://hojat-gazestani.github.io/blogs/haproxy/07-keepalive/03-command-line/</loc>
-  <lastmod>2025-09-06</lastmod>
+  <lastmod>2025-09-05</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.80</priority>
 </url>
