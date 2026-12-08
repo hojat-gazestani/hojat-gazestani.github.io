@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { FaArrowRight, FaDownload } from "react-icons/fa";
+import { FaArrowRight } from "react-icons/fa";
 
 export const Hero = () => {
   return (
@@ -30,7 +30,7 @@ export const Hero = () => {
                 <div className="relative">
                   <Image
                     src="/me.png"
-                    alt="Hojat Gazestani - SRE / AI Infrastructure Engineer"
+                    alt="Hojat Gazestani - Senior Platform Engineer · Site Reliability Engineering"
                     width={300}
                     height={300}
                     className="rounded-full shadow-2xl border-4 border-white dark:border-gray-800 transform hover:scale-105 transition-transform duration-300"
@@ -59,15 +59,15 @@ export const Hero = () => {
               className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-6 leading-tight"
               itemProp="jobTitle"
             >
-              Senior SRE &{" "}
+              Senior Site Reliability Engineer &{" "}
               <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-                MLOps Engineer
+                Platform Engineer
               </span>
             </h2>
 
             {/* Subtitle */}
             <p className="text-xl md:text-2xl text-gray-600 dark:text-gray-300 mb-8 leading-relaxed">
-	      SRE/MLOps engineer who understands systems deeply and is now applying AI to that knowledge
+	      Site Reliability engineer who understands systems deeply and is now applying AI to that knowledge
             </p>
 
             {/* Key Highlights */}
@@ -109,16 +109,6 @@ export const Hero = () => {
               </Link>
             </div>
 
-            {/* Secondary CTA */}
-            <div className="mt-8 flex justify-center lg:justify-start">
-              <Link
-                href="/resume.pdf"
-                className="inline-flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
-              >
-                <FaDownload />
-                <span>Download Resume</span>
-              </Link>
-            </div>
           </div>
         </div>
 

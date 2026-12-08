@@ -1,11 +1,5 @@
-import { FaAws, FaGoogle, FaMicrosoft, FaDocker } from "react-icons/fa";
-import {
-  SiKubernetes,
-  SiCisco,
-  SiMikrotik,
-  SiVmware,
-  SiPython,
-} from "react-icons/si";
+import { FaAws } from "react-icons/fa";
+import { SiKubernetes } from "react-icons/si";
 import Link from "next/link";
 
 export const ProfessionalCertificates = () => {
@@ -23,73 +17,19 @@ export const ProfessionalCertificates = () => {
       icon: <FaAws className="text-orange-500" size={24} />,
     },
     {
-      title: "Python for Everybody Specialization",
-      issuer: "Coursera",
-      url: "https://www.coursera.org/account/accomplishments/specialization/certificate/NS6ZK7PDHZJE",
-      icon: <SiPython className="text-blue-500" size={24} />,
-    },
-    {
-      title: "Google Cloud Fundamentals: Core Infrastructure",
-      issuer: "Coursera",
-      url: "https://coursera.org/share/5937915de1650adb7494afd98992239a",
-      icon: <FaGoogle className="text-blue-400" size={24} />,
-    },
-    {
-      title: "Container & Kubernetes Essentials V2",
+      title: "Container & Kubernetes Essentials",
       issuer: "Coursera",
       url: "https://www.credly.com/badges/40aa2f6e-68c0-4726-8147-7ce6ca06074f/linked_in_profile",
       icon: <SiKubernetes className="text-blue-500" size={24} />,
     },
     {
-      title: "Introduction to Containers with Docker, Kubernetes & OpenShift",
-      issuer: "Coursera",
-      url: "https://www.coursera.org/account/accomplishments/certificate/YHKRLDZ2W63M",
-      icon: <FaDocker className="text-blue-400" size={24} />,
-    },
-    {
-      title: "AWS CloudFront: Serve content from multiple S3 buckets",
-      issuer: "Coursera",
-      url: "https://www.coursera.org/account/accomplishments/certificate/KV2W7CGP9WYV",
-      icon: <FaAws className="text-orange-500" size={24} />,
-    },
-    {
-      title: "Routing & Switching (CCNA, CCNP)",
-      issuer: "Cisco",
-      icon: <SiCisco className="text-blue-500" size={24} />,
-    },
-    {
-      title: "Data Center (CCNA, CCNP)",
-      issuer: "Cisco",
-      icon: <SiCisco className="text-blue-500" size={24} />,
-    },
-    {
-      title: "Mikrotik (MTCNA, MTCRE, MTCWE)",
-      issuer: "Mikrotik",
-      icon: <SiMikrotik className="text-red-500" size={24} />,
-    },
-    {
-      title: "Microsoft (MCSA)",
-      issuer: "Microsoft",
-      icon: <FaMicrosoft className="text-blue-500" size={24} />,
-    },
-    {
-      title: "VMware (VCP, NSX, SRM)",
-      issuer: "VMware",
-      icon: <SiVmware className="text-blue-500" size={24} />,
-    },
-    {
       title: "PWK (Penetration Testing with Kali Linux)",
-      issuer: "Offensive Security",
-    },
-    {
-      title: "ISMS (Information Security Management System)",
-      issuer: "ISO/IEC 27001",
-    },
-    {
-      title: "EMC Storage Certifications",
-      issuer: "Dell EMC",
+      issuer: "Offensive Security (OSCP/PWK)",
     },
   ];
+
+  const earlierCredentials =
+    "CCNP, VCP, ISO/IEC 27001, OSCP/PWK";
 
   return (
     <section className="max-w-4xl mx-auto py-8 px-4">
@@ -140,6 +80,10 @@ export const ProfessionalCertificates = () => {
           </div>
         ))}
       </div>
+
+      <p className="mt-6 text-sm text-gray-500 dark:text-gray-400">
+        Earlier Infrastructure &amp; Networking Credentials: {earlierCredentials}
+      </p>
     </section>
   );
 };

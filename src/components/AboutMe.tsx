@@ -3,18 +3,13 @@ import {
   FaDocker,
   FaPython,
   FaLinux,
-  FaGitAlt,
   FaServer,
-  FaCode,
-  FaCloud,
-  FaShieldAlt,
   FaChartLine,
   FaBrain,
   FaPlug,
   FaRobot,
   FaSync,
   FaBolt,
-  FaCogs,
   FaKey,
   FaProjectDiagram,
 } from "react-icons/fa";
@@ -26,43 +21,33 @@ import {
   SiArgo,
   SiPrometheus,
   SiGrafana,
-  SiRabbitmq,
-  SiRedis,
-  SiPfsense,
   SiDjango,
   SiHelm,
-  SiLangchain,
   SiCeph,
   SiFlux,
-  SiCelery,
   SiElasticsearch,
-  SiNginx,
+  SiTerraform,
 } from "react-icons/si";
 
 export const AboutMe = () => {
   const skillCategories = [
     {
-      name: "Cloud & Infrastructure",
+      name: "Cloud, Orchestration & Storage",
       skills: [
+        {
+          name: "Kubernetes (EKS, Kubespray)",
+          level: "Expert",
+          icon: <SiKubernetes className="text-blue-500" />,
+        },
         {
           name: "AWS",
           level: "Expert",
           icon: <FaAws className="text-orange-500" />,
         },
         {
-          name: "EKS",
-          level: "Expert",
-          icon: <FaCloud className="text-orange-500" />,
-        },
-        {
           name: "OpenStack",
           level: "Expert",
           icon: <SiOpenstack className="text-red-500" />,
-        },
-        {
-          name: "Kubernetes",
-          level: "Expert",
-          icon: <SiKubernetes className="text-blue-500" />,
         },
         {
           name: "Docker",
@@ -80,44 +65,29 @@ export const AboutMe = () => {
           icon: <SiHelm className="text-teal-500" />,
         },
         {
-          name: "Kubespray",
+          name: "Linux",
           level: "Expert",
-          icon: <FaCode className="text-gray-700 dark:text-gray-300" />,
+          icon: <FaLinux className="text-yellow-500" />,
         },
       ],
     },
     {
-      name: "Programming",
+      name: "GitOps, IaC & Platform Security",
       skills: [
         {
-          name: "Python",
+          name: "Terraform",
           level: "Expert",
-          icon: <FaPython className="text-blue-500" />,
-        },
-        {
-          name: "Bash",
-          level: "Expert",
-          icon: <FaCode className="text-gray-700 dark:text-gray-300" />,
+          icon: <SiTerraform className="text-purple-600" />,
         },
         {
           name: "Ansible",
           level: "Expert",
           icon: <SiAnsible className="text-red-500" />,
         },
-      ],
-    },
-    {
-      name: "CI/CD & GitOps",
-      skills: [
         {
-          name: "GitLab",
+          name: "GitLab CI/CD",
           level: "Expert",
           icon: <SiGitlab className="text-orange-500" />,
-        },
-        {
-          name: "Git",
-          level: "Expert",
-          icon: <FaGitAlt className="text-orange-500" />,
         },
         {
           name: "ArgoCD",
@@ -135,39 +105,14 @@ export const AboutMe = () => {
           icon: <FaSync className="text-blue-500" />,
         },
         {
-          name: "CI/CD",
+          name: "PKI",
           level: "Expert",
-          icon: <FaCogs className="text-purple-500" />,
+          icon: <FaKey className="text-green-500" />,
         },
       ],
     },
     {
-      name: "Web & Application",
-      skills: [
-        {
-          name: "Django",
-          level: "Expert",
-          icon: <SiDjango className="text-green-600" />,
-        },
-        {
-          name: "Nginx",
-          level: "Expert",
-          icon: <SiNginx className="text-green-500" />,
-        },
-        {
-          name: "HAProxy",
-          level: "Expert",
-          icon: <FaServer className="text-blue-500" />,
-        },
-        {
-          name: "Celery",
-          level: "Expert",
-          icon: <SiCelery className="text-amber-600" />,
-        },
-      ],
-    },
-    {
-      name: "Monitoring & Observability",
+      name: "Observability & Reliability",
       skills: [
         {
           name: "Prometheus",
@@ -185,9 +130,14 @@ export const AboutMe = () => {
           icon: <SiGrafana className="text-orange-500" />,
         },
         {
-          name: "Zabbix",
+          name: "OpenTelemetry",
+          level: "Advanced",
+          icon: <FaBolt className="text-purple-500" />,
+        },
+        {
+          name: "HAProxy",
           level: "Expert",
-          icon: <FaServer className="text-red-500" />,
+          icon: <FaServer className="text-blue-500" />,
         },
         {
           name: "Elasticsearch",
@@ -197,12 +147,17 @@ export const AboutMe = () => {
       ],
     },
     {
-      name: "AI & LLM",
+      name: "AI / LLM Infrastructure & Backend",
       skills: [
         {
-          name: "LangChain",
+          name: "Python",
           level: "Expert",
-          icon: <SiLangchain className="text-blue-500" />,
+          icon: <FaPython className="text-blue-500" />,
+        },
+        {
+          name: "Django / DRF",
+          level: "Expert",
+          icon: <SiDjango className="text-green-600" />,
         },
         {
           name: "LangGraph",
@@ -210,69 +165,24 @@ export const AboutMe = () => {
           icon: <FaProjectDiagram className="text-amber-600" />,
         },
         {
-          name: "RAG",
-          level: "Expert",
-          icon: <FaBrain className="text-purple-500" />,
-        },
-        {
           name: "MCP",
           level: "Expert",
           icon: <FaPlug className="text-orange-500" />,
         },
         {
-          name: "LLM Agents",
+          name: "RAG",
           level: "Expert",
-          icon: <FaRobot className="text-purple-500" />,
+          icon: <FaBrain className="text-purple-500" />,
         },
         {
           name: "vLLM",
-          level: "Expert",
+          level: "Advanced",
           icon: <FaBolt className="text-blue-500" />,
         },
-      ],
-    },
-    {
-      name: "Networking & Security",
-      skills: [
         {
-          name: "Linux",
-          level: "Expert",
-          icon: <FaLinux className="text-yellow-500" />,
-        },
-        {
-          name: "pfSense",
-          level: "Expert",
-          icon: <SiPfsense className="text-orange-500" />,
-        },
-        {
-          name: "Juniper",
-          level: "Expert",
-          icon: <FaServer className="text-blue-500" />,
-        },
-        {
-          name: "Firepower",
-          level: "Expert",
-          icon: <FaShieldAlt className="text-red-500" />,
-        },
-        {
-          name: "PKI",
-          level: "Expert",
-          icon: <FaKey className="text-green-500" />,
-        },
-      ],
-    },
-    {
-      name: "Message Brokers & Databases",
-      skills: [
-        {
-          name: "RabbitMQ",
-          level: "Expert",
-          icon: <SiRabbitmq className="text-orange-500" />,
-        },
-        {
-          name: "Redis",
-          level: "Expert",
-          icon: <SiRedis className="text-red-500" />,
+          name: "MLflow",
+          level: "Advanced",
+          icon: <FaRobot className="text-purple-500" />,
         },
       ],
     },
@@ -308,6 +218,10 @@ export const AboutMe = () => {
 	    Kubernetes, cloud infrastructure, CI/CD, observability, and Python,
 	    with practical experience across AWS, Ansible, GitOps,
 	    Prometheus/VictoriaMetrics, Elasticsearch, and developer platforms.
+	    Experienced in multi-cluster lifecycle management, GitOps release
+	    engineering, self-healing and automated incident triage, and
+	    reducing blast radius through layered observability and SLO-driven
+	    reliability work.
           </p>
           <p className="text-lg text-gray-600 dark:text-gray-300 leading-8 hyphens-auto">
 	    Experienced in connecting knowledge across infrastructure layers—from Linux

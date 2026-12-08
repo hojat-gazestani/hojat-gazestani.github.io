@@ -3,7 +3,7 @@ export const StructuredData = () => {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Hojat Gazestani",
-    jobTitle: "Cloud Engineer | DevOps Specialist",
+    jobTitle: "Senior Site Reliability Engineer / AI Infrastructure Engineer",
     url: "https://hojat-gazestani.github.io",
     image: "/me.png",
     sameAs: [
@@ -25,8 +25,8 @@ export const StructuredData = () => {
     ],
     hasOccupation: {
       "@type": "Occupation",
-      name: "DevOps Engineer",
-      skills: "Kubernetes, AWS, OpenStack, CI/CD, Python",
+      name: "Site Reliability Engineer",
+      skills: "Kubernetes, AWS, OpenStack, Terraform, GitOps (ArgoCD/FluxCD), Prometheus, VictoriaMetrics, Grafana, Elasticsearch, Python, FastAPI, LangGraph, MCP, RAG, vLLM, MLflow",
     },
   };
 

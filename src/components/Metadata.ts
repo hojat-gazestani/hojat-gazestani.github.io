@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 
 export const metadataConfig: Metadata = {
   metadataBase: new URL("https://hojat-gazestani.github.io"),
-  title: "Hojat Gazestani | Cloud Engineer & DevOps Specialist",
+  title: "Hojat Gazestani | Senior SRE & AI Infrastructure Engineer",
   description:
-    "Professional portfolio of Hojat Gazestani, showcasing expertise in Kubernetes, AWS, OpenStack, and DevOps engineering with 10+ years of experience.",
+    "Professional portfolio of Hojat Gazestani, Senior Site Reliability Engineer and AI Infrastructure Engineer. Kubernetes, AWS, OpenStack, GitOps, observability, and agentic AI platform engineering with 10+ years of experience.",
   keywords: [
     "DevOps",
     "Kubernetes",
@@ -17,7 +17,7 @@ export const metadataConfig: Metadata = {
   openGraph: {
     type: "website",
     url: "https://hojat-gazestani.github.io",
-    title: "Hojat Gazestani | Cloud Engineer & DevOps Specialist",
+    title: "Hojat Gazestani | Senior SRE & AI Infrastructure Engineer",
     description:
       "Professional portfolio showcasing 10+ years of DevOps and cloud engineering experience",
     images: [

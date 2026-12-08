@@ -4,15 +4,15 @@ import { FaExternalLinkAlt } from "react-icons/fa";
 export const ProfessionalExperience = () => {
   const experiences = [
     {
-      role: "Cloud Engineer | DevOps | Kubernetes | AWS (Contract)",
-      period: "May 2023 – Present",
+      role: "Senior Site Reliability Engineer (Contract)",
+      period: "Aug 2022 – Present",
       company: "Nethightech",
       website: "https://www.nethightech.com/",
       location: "Lisbon, Portugal",
       achievements: [
-        "Developed scalable services on AWS using EC2 Auto Scaling, ELB, S3, and DynamoDB",
-        "Engineered AWS EKS Kubernetes clusters with Terraform, reducing deployment time by 60%",
-        "Optimized Kubernetes deployments using Kubespray and Bash scripts, achieving 80% faster application launches",
+	"Created Chapar, a Python-based Gerrit–Jira integration with webhook-driven bidirectional synchronization, reflecting Gerrit changes in Jira and Jira issue updates in Gerrit. Enabled business stakeholders to participate in code approval workflows by translating Jira decisions into Gerrit review votes. Integrated an AI agent to generate non-technical summaries of code changes.",
+	"Introduced GitOps-based CI/CD using GitLab CI and ArgoCD for 80+ services, implementing versioned releases and Git-based rollback and reducing deployment time.",
+	"Investigated elevated TCP retransmissions across the production network, collaborating with the network team to assess broadcast-domain limitations and potential segmentation improvements.",
         <>
           Created HAProxy training materials (
           <Link
@@ -32,19 +32,18 @@ export const ProfessionalExperience = () => {
           </Link>
           ) boosting content delivery by 50%
         </>,
-        "Implemented GitLab CI/CD with Kustomize and Flux, reducing delivery time by 80%",
       ],
     },
     {
-      role: "OpenStack DevOps Engineer",
-      period: "Sep 2021 – Dec 2022",
+      role: "Cloud Infrastructure Engineer (OpenStack)",
+      period: "Jun 2021 – Jul 2022",
       company: "ArcFava",
       website: "http://www.arcfava.com/",
       location: "Remote",
       achievements: [
-        "Architected OpenStack and Ceph infrastructure, improving network management by 40%",
-        "Transformed single-node Redis to cluster, achieving 100% scalability and 70% reliability boost",
-        "Redesigned RabbitMQ into cluster configuration, improving scalability and stability by 80%",
+	"Designed and operated a private cloud with OpenStack, backed by a three-node Ceph cluster for highly available object and block storage.",
+	"Migrated Redis to a high-availability Sentinel setup, reducing failover time during node loss.",
+	"Replaced a single-node RabbitMQ with a three-node cluster, removing a single point of failure in asynchronous processing.",
       ],
     },
     {
@@ -54,10 +53,9 @@ export const ProfessionalExperience = () => {
       website: "https://mahsan.co/",
       location: "Tehran, Iran",
       achievements: [
-        "Optimized Python unit tests in CI/CD, improving code management by 100%",
-        "Automated Netbox-VMware vCenter synchronization with Python",
-        "Implemented monitoring stack (Zabbix, Grafana, Prometheus, cAdvisor)",
-        "Established SLAs for 50+ web services in Zabbix",
+	"Reduced CI pipeline execution time by restructuring and parallelizing the Python test stages.",
+	"Automated NetBox–vCenter synchronization in Python, bringing 200+ additional endpoints under monitoring.",
+	"Built SLA reporting for 50 production web services with Prometheus, Grafana, and Zabbix."
       ],
     },
     {
@@ -66,11 +64,8 @@ export const ProfessionalExperience = () => {
       company: "Didehbannet",
       location: "Tehran, Iran",
       achievements: [
-        "Designed and secured new server room infrastructure",
-        "Implemented Kubernetes/Docker storage optimization saving high-cost storage space",
-        "Redesigned core network security (Juniper, FortiGate) improving security by 80%",
-        "Automated network management with Python scripts",
-        "Configured EMC Unity and HP SAN storage for VMware HA clusters",
+	"Secured a WAN spanning 85+ cities (Juniper, FortiGate) and hardened 30+ Cisco switches with Layer 2 security controls.",
+	"Helped build a two-site VMware disaster recovery environment using SRM, vCenter, Veeam, and EMC storage, supporting recovery of 100+ virtual machines.",
       ],
     },
   ];

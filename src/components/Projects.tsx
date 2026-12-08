@@ -10,9 +10,10 @@ type Project = {
 
 const projects: Project[] = [
   {
-    title: "Agentic Kubernetes Root Cause Analysis Platform",
+    title: "Jamasp — AI-Assisted Kubernetes Root Cause Analysis Platform",
     tech: [
       "Python",
+      "FastAPI",
       "LangGraph",
       "MCP",
       "Kubernetes",
@@ -20,25 +21,20 @@ const projects: Project[] = [
       "VictoriaMetrics",
       "LLM",
     ],
-    repoUrl: "https://github.com/hojat-gazestani/k8s-AI-Assistant",
+    repoUrl: "https://github.com/hojat-gazestani/k8s-rca-agent",
     points: [
-      "Built an agentic Kubernetes Root Cause Analysis platform that investigates alerts using live metrics, logs, Kubernetes state, and historical incident data.",
-      "Designed a LangGraph-based autonomous workflow for planning investigations, collecting evidence, verification, and RCA generation.",
-      "Integrated infrastructure and observability capabilities through MCP tools, including Kubernetes, VictoriaMetrics, and Elasticsearch.",
-      "Implemented evidence-driven RCA to distinguish observed facts from inferred causes and reduce unsupported conclusions.",
-      "Added incident-history retrieval using RAG to correlate current failures with previous incidents.",
-      "Designed structured RCA reports containing affected workloads, pod/node status, events, metrics, logs, and supporting evidence.",
+      "Built a multi-step agent workflow (plan → gather evidence → verify → diagnose) to investigate Kubernetes alerts across three clusters (500+ nodes), correlating metrics, logs, cluster state, and historical incidents.",
+      "Exposed Kubernetes, VictoriaMetrics, and Elasticsearch to the agent as three MCP tools; logs are queried live, while RAG retrieves similar past incidents and runbooks.",
+      "Curated an evaluation dataset of approximately 2,000 labeled incidents, derived from 20,000+ historical alerts, and integrated it into CI as a regression gate to assess root-cause accuracy after every prompt, model, or agent change.",
     ],
   },
   {
-    title: "Agentic Job Search / Career Automation",
+    title: "Homa — AI Job Search Agent",
     tech: ["Python", "LangGraph", "LLM", "vLLM", "Tavily"],
     repoUrl: "https://github.com/hojat-gazestani/ai-job-agent",
     points: [
-      "Built an agentic job-search system that evaluates engineering positions against a structured candidate profile.",
-      "Implemented Planner → Verifier → Scoring workflow using LangGraph.",
-      "Integrated web search and local OpenAI-compatible LLM infrastructure for job discovery and evaluation.",
       "Designed candidate/job matching around Kubernetes, SRE, DevOps, cloud, AI infrastructure, and agentic engineering requirements.",
+      "Designed structured evaluation workflows to assess opportunities against technical experience, seniority, location, and career preferences, helping prioritize relevant positions.",
     ],
   },
 ];

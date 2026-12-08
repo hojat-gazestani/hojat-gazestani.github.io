@@ -39,13 +39,6 @@ export const PersonalInfo = () => {
       category: "Direct Contact",
       items: [
         {
-          icon: <FaPhone size={20} />,
-          text: "(+98) 913 863 6926",
-          type: "phone",
-          href: "tel:+989138636926",
-          description: "Call or WhatsApp",
-        },
-        {
           icon: <FaEnvelope size={20} />,
           text: "Hojat.Gazestani@gmail.com",
           type: "email",
