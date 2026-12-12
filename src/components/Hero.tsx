@@ -23,7 +23,7 @@ export const Hero = () => {
 
             {/* Name */}
             <h1
-              className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-2"
+              className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent mb-2"
               itemProp="name"
             >
               Hojat Gazestani
