@@ -188,6 +188,39 @@ export const AboutMe = () => {
     },
   ];
 
+  const highlights = [
+    {
+      label: "AI & Agentic Infrastructure",
+      description:
+        "Built an AI-assisted Kubernetes root-cause analysis platform (Jamasp) across 3 clusters (500+ nodes) using Python, FastAPI, LangGraph, MCP, RAG, vLLM, and OpenTelemetry, backed by a 2,000-incident CI regression evaluation gate.",
+    },
+    {
+      label: "Kubernetes & Bare-Metal Scale",
+      description:
+        "Provisioned and operated production Kubernetes clusters across 500+ bare-metal servers using Kubespray, Ansible, and Bash.",
+    },
+    {
+      label: "CI/CD & GitOps",
+      description:
+        "Implemented GitLab CI and ArgoCD release workflows for 80+ services, cutting deployment time under 5 minutes.",
+    },
+    {
+      label: "Cloud & Distributed Storage",
+      description:
+        "Architected and operated OpenStack private clouds across 8 compute nodes backed by ~1 PB of Ceph storage.",
+    },
+    {
+      label: "Reliability & Observability",
+      description:
+        "Established SLO-based alerting, layered observability, and incident management practices, reducing MTTR from 4 hours to 1 hour.",
+    },
+    {
+      label: "Platform Automation",
+      description:
+        "Built Python services and bidirectional webhook integrations (including Gerrit–Jira automation) to eliminate manual operational bottlenecks.",
+    },
+  ];
+
   const getLevelColor = (level: string) => {
     switch (level) {
       case "Expert":
@@ -212,33 +245,27 @@ export const AboutMe = () => {
       <section className="mb-12">
         <div className="space-y-6 text-justify">
           <p className="text-lg text-gray-600 dark:text-gray-300 leading-8 hyphens-auto">
-	    Senior SRE / AI Infrastructure Engineer with 10+ years of hands-on
-	    experience building, operating, and automating reliable infrastructure
-	    and distributed systems. Strong background in Linux, networking, security,
-	    Kubernetes, cloud infrastructure, CI/CD, observability, and Python,
-	    with practical experience across AWS, Ansible, GitOps,
-	    Prometheus/VictoriaMetrics, Elasticsearch, and developer platforms.
-	    Experienced in multi-cluster lifecycle management, GitOps release
-	    engineering, self-healing and automated incident triage, and
-	    reducing blast radius through layered observability and SLO-driven
-	    reliability work.
+            I’m a Senior Site Reliability, Platform, and AI Infrastructure Engineer with 10+ years of experience designing, automating, and operating resilient production systems across bare-metal environments, private clouds, and Kubernetes platforms—now applying that systems engineering background to LLM inference and agentic infrastructure.
           </p>
-          <p className="text-lg text-gray-600 dark:text-gray-300 leading-8 hyphens-auto">
-	    Experienced in connecting knowledge across infrastructure layers—from Linux
-	    and networking to Kubernetes, security, monitoring, and automation—to troubleshoot
-	    complex production problems and build reliable systems. Recently focused
-	    on applying AI, LLMs, RAG, agentic systems, LangGraph, and MCP to infrastructure
-	    and SRE workflows, including incident analysis, observability,
-	    troubleshooting, infrastructure automation, and developer productivity.
-          </p>
-          <p className="text-lg text-gray-600 dark:text-gray-300 leading-8 hyphens-auto">
-	    Passionate about technology and continuous learning,
-	    with a strong ability to quickly learn new tools, systems,
-	    and technologies and turn them into practical solutions. Motivated
-	    by understanding how systems work end-to-end, automating repetitive
-	    operational work, and using AI to make infrastructure operations
-	    more intelligent, efficient, and reliable.
-          </p>
+
+          <div className="text-left">
+            <h2 className="text-2xl font-semibold text-gray-800 dark:text-gray-200 mb-6">
+              Key Impact
+            </h2>
+            <ol className="relative border-l border-gray-200 dark:border-gray-700 space-y-8 ml-2">
+              {highlights.map((highlight, index) => (
+                <li key={index} className="relative ml-6">
+                  <span className="absolute -left-[1.875rem] top-2 h-3 w-3 rounded-full bg-blue-500 ring-4 ring-white dark:ring-gray-900" />
+                  <h3 className="text-lg font-semibold text-gray-900 dark:text-white">
+                    {highlight.label}
+                  </h3>
+                  <p className="mt-1 text-base text-gray-600 dark:text-gray-300 leading-7">
+                    {highlight.description}
+                  </p>
+                </li>
+              ))}
+            </ol>
+          </div>
         </div>
       </section>
 
