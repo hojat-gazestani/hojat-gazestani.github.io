@@ -13,39 +13,14 @@ export const Hero = () => {
       </div>
 
       <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col-reverse lg:flex-row items-center gap-12">
+        <div className="flex flex-col-reverse lg:flex-row items-center justify-between gap-12">
           {/* Text Content */}
           <div
             className="flex-1 text-center lg:text-left"
             itemScope
             itemType="http://schema.org/Person"
           >
-            {/* Profile Image */}
-            <div className="flex-1 flex justify-center lg:justify-end order-first lg:order-last">
-              <div className="relative">
-                {/* Glow Effect */}
-                <div className="absolute inset-0 bg-gradient-to-r from-blue-400 to-purple-400 rounded-full blur-2xl opacity-30 animate-pulse"></div>
 
-                {/* Profile Image */}
-                <div className="relative">
-                  <Image
-                    src="/me.png"
-                    alt="Hojat Gazestani - Senior Platform Engineer · Site Reliability Engineering"
-                    width={300}
-                    height={300}
-                    className="rounded-full shadow-2xl border-4 border-white dark:border-gray-800 transform hover:scale-105 transition-transform duration-300"
-                    priority
-                  />
-
-                  {/* Floating Badge */}
-                  <div className="absolute -bottom-4 -right-4 bg-white dark:bg-gray-800 rounded-full p-3 shadow-lg border border-gray-200 dark:border-gray-700">
-                    <div className="w-8 h-8 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full flex items-center justify-center">
-                      <span className="text-white text-sm font-bold">✓</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
             {/* Name */}
             <h1
               className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-2"
@@ -59,63 +34,72 @@ export const Hero = () => {
               className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-6 leading-tight"
               itemProp="jobTitle"
             >
-              Senior Site Reliability Engineer &{" "}
+              Senior Site Reliability, Platform &amp;{" "}
               <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-                Platform Engineer
+                AI Infrastructure Engineer
               </span>
             </h2>
 
             {/* Subtitle */}
-            <p className="text-xl md:text-2xl text-gray-600 dark:text-gray-300 mb-8 leading-relaxed">
-	      Site Reliability engineer who understands systems deeply and is now applying AI to that knowledge
+            <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-8 leading-relaxed">
+	      10+ years designing and operating resilient bare-metal, cloud, and Kubernetes systems at scale—now bringing AI intelligence and agentic workflows to infrastructure operations.
             </p>
 
-            {/* Key Highlights */}
-            <div className="flex flex-wrap justify-center lg:justify-start gap-6 mb-10 text-sm text-gray-600 dark:text-gray-400">
+            {/* Verifiable Key Highlights */}
+            <div className="flex flex-wrap justify-center lg:justify-start gap-6 mb-10 text-sm font-medium text-gray-700 dark:text-gray-300">
               <div className="flex items-center">
                 <span className="w-2 h-2 bg-green-500 rounded-full mr-2"></span>
-                <span>10+ Years Experience</span>
+                <span>10+ Years Production SRE</span>
               </div>
               <div className="flex items-center">
                 <span className="w-2 h-2 bg-blue-500 rounded-full mr-2"></span>
-                <span>Kubernetes Expert</span>
+                <span>500+ Node Kubernetes</span>
               </div>
               <div className="flex items-center">
                 <span className="w-2 h-2 bg-purple-500 rounded-full mr-2"></span>
-                <span>AWS Certified</span>
+                <span>1 PB Ceph &amp; OpenStack</span>
               </div>
               <div className="flex items-center">
                 <span className="w-2 h-2 bg-yellow-500 rounded-full mr-2"></span>
-                <span>Python/Django</span>
+                <span>Python, vLLM &amp; LangGraph</span>
               </div>
             </div>
 
             {/* Call-to-Action Buttons */}
-            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center lg:items-start">
-              <Link
-                href="/blogs"
-                className="group bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:from-blue-700 hover:to-purple-700 transform hover:scale-105 transition-all duration-200 shadow-lg hover:shadow-xl flex items-center gap-2"
-              >
-                Read My Blogs
-                <FaArrowRight className="group-hover:translate-x-1 transition-transform" />
-              </Link>
-
+            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center">
               <Link
                 href="#contact"
-                className="group border-2 border-blue-600 text-blue-600 dark:text-blue-400 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 dark:hover:text-white transform hover:scale-105 transition-all duration-200 flex items-center gap-2"
+                className="group bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:from-blue-700 hover:to-purple-700 transform hover:scale-105 transition-all duration-200 shadow-lg hover:shadow-xl flex items-center gap-2"
               >
                 Get In Touch
                 <FaArrowRight className="group-hover:translate-x-1 transition-transform" />
               </Link>
+
+              <Link
+                href="/blogs"
+                className="group border-2 border-blue-600 text-blue-600 dark:text-blue-400 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 dark:hover:text-white transform hover:scale-105 transition-all duration-200 flex items-center gap-2"
+              >
+                Read Technical Blogs
+                <FaArrowRight className="group-hover:translate-x-1 transition-transform" />
+              </Link>
             </div>
-
           </div>
-        </div>
 
-        {/* Scroll Indicator */}
-        <div className="absolute bottom-6 left-1/2 transform -translate-x-1/2 animate-bounce">
-          <div className="w-6 h-10 border-2 border-gray-400 dark:border-gray-600 rounded-full flex justify-center">
-            <div className="w-1 h-3 bg-gray-400 dark:bg-gray-600 rounded-full mt-2 animate-pulse"></div>
+          {/* Profile Image (Sibling for proper lg:flex-row layout) */}
+          <div className="flex-shrink-0 flex justify-center lg:justify-end">
+            <div className="relative">
+              <div className="absolute inset-0 bg-gradient-to-r from-blue-400 to-purple-400 rounded-full blur-2xl opacity-30 animate-pulse"></div>
+              <div className="relative">
+                <Image
+                  src="/me.png"
+                  alt="Hojat Gazestani - Senior Site Reliability, Platform, and AI Infrastructure Engineer"
+                  width={280}
+                  height={280}
+                  className="rounded-full shadow-2xl border-4 border-white dark:border-gray-800 transform hover:scale-105 transition-transform duration-300"
+                  priority
+                />
+              </div>
+            </div>
           </div>
         </div>
       </div>
