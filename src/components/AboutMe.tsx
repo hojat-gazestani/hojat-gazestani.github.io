@@ -212,7 +212,7 @@ export const AboutMe = () => {
     {
       label: "Reliability & Observability",
       description:
-        "Established SLO-based alerting, layered observability, and incident management practices, reducing MTTR from 4 hours to 1 hour.",
+        "Established SLO-based alerting, layered observability, and incident management practices, reducing MTTR to under 1 hour.",
     },
     {
       label: "Platform Automation",
