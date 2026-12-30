@@ -29,7 +29,7 @@ export const PersonalInfo = () => {
       items: [
         {
           icon: <FaMapMarkerAlt size={20} />,
-          text: "Tehran, Iran",
+          text: "Istanbul, Turkey",
           type: "text",
           description: "Available for remote work worldwide",
         },
@@ -90,23 +90,6 @@ export const PersonalInfo = () => {
   return (
     <div id="contact" className="max-w-4xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
       <section className="text-center mb-12">
-        {/* Quick Contact Buttons */}
-        <div className="flex flex-wrap gap-3 justify-center mb-8">
-          <Link
-            href="mailto:Hojat.Gazestani@gmail.com"
-            className="inline-flex items-center gap-2 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors shadow-sm hover:shadow-md"
-          >
-            <FaEnvelope />
-            <span>Email Me</span>
-          </Link>
-          <Link
-            href="tel:+989138636926"
-            className="inline-flex items-center gap-2 bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors shadow-sm hover:shadow-md"
-          >
-            <FaPhone />
-            <span>Call Me</span>
-          </Link>
-        </div>
 
         {/* Contact Information Cards */}
         <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg">
