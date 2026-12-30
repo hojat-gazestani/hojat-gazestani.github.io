@@ -37,6 +37,16 @@ const projects: Project[] = [
       "Designed structured evaluation workflows to assess opportunities against technical experience, seniority, location, and career preferences, helping prioritize relevant positions.",
     ],
   },
+  {
+    title: "Blockchain Implementation",
+    tech: ["Python", "LevelDB", "ECDSA", "Proof of Work"],
+    repoUrl: "https://github.com/hojat-gazestani/Blockchain",
+    points: [
+      "Built a blockchain prototype implementing Proof-of-Work mining, SHA-256 block hashing, and chain integrity validation.",
+      "Implemented digitally signed transactions using ECDSA on the SECP256k1 curve.",
+      "Designed persistent block storage using LevelDB, including block retrieval and chain-tip tracking.",
+    ],
+  },
 ];
 
 export const Projects = () => {

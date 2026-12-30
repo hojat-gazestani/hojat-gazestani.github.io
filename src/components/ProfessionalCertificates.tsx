@@ -22,14 +22,7 @@ export const ProfessionalCertificates = () => {
       url: "https://www.credly.com/badges/40aa2f6e-68c0-4726-8147-7ce6ca06074f/linked_in_profile",
       icon: <SiKubernetes className="text-blue-500" size={24} />,
     },
-    {
-      title: "PWK (Penetration Testing with Kali Linux)",
-      issuer: "Offensive Security (OSCP/PWK)",
-    },
   ];
-
-  const earlierCredentials =
-    "CCNP, VCP, ISO/IEC 27001, OSCP/PWK";
 
   return (
     <section className="max-w-4xl mx-auto py-8 px-4">
@@ -81,9 +74,7 @@ export const ProfessionalCertificates = () => {
         ))}
       </div>
 
-      <p className="mt-6 text-sm text-gray-500 dark:text-gray-400">
-        Earlier Infrastructure &amp; Networking Credentials: {earlierCredentials}
-      </p>
+
     </section>
   );
 };

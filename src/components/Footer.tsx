@@ -8,7 +8,7 @@ export function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center">
           <div className="mb-4 md:mb-0">
             <p className="text-gray-600 dark:text-gray-300">
-              © {new Date().getFullYear()} Hojat Gazestani. All rights reserved.
+              © {new Date().getFullYear()} Hojat Gazestani. No rights reserved. Fork it, use it, break it, improve it.
             </p>
           </div>
 
