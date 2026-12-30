@@ -24,7 +24,6 @@ import {
   SiDjango,
   SiHelm,
   SiCeph,
-  SiFlux,
   SiElasticsearch,
   SiTerraform,
 } from "react-icons/si";
@@ -93,11 +92,6 @@ export const AboutMe = () => {
           name: "ArgoCD",
           level: "Expert",
           icon: <SiArgo className="text-blue-500" />,
-        },
-        {
-          name: "FluxCD",
-          level: "Expert",
-          icon: <SiFlux className="text-amber-500" />,
         },
         {
           name: "GitOps",
