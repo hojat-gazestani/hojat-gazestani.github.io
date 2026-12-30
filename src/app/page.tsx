@@ -27,7 +27,7 @@ export default function Home() {
       <StructuredData />
       <div className="font-sans min-h-screen flex flex-col">
         <main className="flex-grow p-8 sm:p-20">
-          <div className="max-w-4xl mx-auto flex flex-col gap-12">
+          <div className="max-w-4xl mx-auto flex flex-col gap-3">
             <Hero />
             <PersonalInfo />
             <AboutMe />
