@@ -11,6 +11,7 @@ export const ProfessionalExperience = () => {
       location: "Lisbon, Portugal",
       achievements: [
 	"Created Chapar, a Python-based Gerrit–Jira integration with webhook-driven bidirectional synchronization, reflecting Gerrit changes in Jira and Jira issue updates in Gerrit. Enabled business stakeholders to participate in code approval workflows by translating Jira decisions into Gerrit review votes. Integrated an AI agent to generate non-technical summaries of code changes.",
+	"Automated Kubernetes cluster provisioning across 500+ bare-metal servers using Kubespray and Bash.",
 	"Introduced GitOps-based CI/CD using GitLab CI and ArgoCD for 80+ services, implementing versioned releases and Git-based rollback and reducing deployment time.",
 	"Investigated elevated TCP retransmissions across the production network, collaborating with the network team to assess broadcast-domain limitations and potential segmentation improvements.",
         <>
